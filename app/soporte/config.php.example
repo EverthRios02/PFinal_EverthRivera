@@ -2,16 +2,15 @@
 if (session_status() !== PHP_SESSION_ACTIVE) {
     session_start();
 }
-// Datos de ejemplo para que cualquiera que clone el repo sepa que poner
+// Variables de configuracion del sistema
 // Base de datos
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'gestion_incidencias');
-define('DB_USER', 'root');
-define('DB_PASS', '');
-define('DB_CHARSET', 'utf8mb4');
+define('DB_USER', 'everthPc');
+define('DB_PASS', 'everthPc');
+define('DB_NAME', 'incidencias');
 
 // Email (PHPMailer)
-define('PASS_MAIL', 'xxxx xxxx xxxx xxxx');
+define('PASS_MAIL', 'jjii gzbe mucr ijyx');
 
 /**
  * Devuelve la URL base del proyecto.
@@ -21,9 +20,10 @@ define('PASS_MAIL', 'xxxx xxxx xxxx xxxx');
 $hostsLocales = ['localhost', '127.0.0.1'];
 $esLocal = in_array($_SERVER['HTTP_HOST'] ?? '', $hostsLocales, true);
 define('SITE_URL', $esLocal
-    ? 'http://localhost/Gestion_Incidencias/'
+    ? 'http://localhost/PFinal_EverthRivera/'
     : 'https://tu-dominio.com/'
 );
 function base_url($path = '') {
     return SITE_URL . ltrim($path, '/');
 }
+
