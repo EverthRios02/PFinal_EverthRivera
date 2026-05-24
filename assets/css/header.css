@@ -13,7 +13,6 @@ html {
     scroll-padding-top: var(--header-scroll-offset);
 }
 
-/* Header sticky + navegación (desktop horizontal, móvil colapsable) */
 .main-header {
     position: sticky;
     top: 0;
