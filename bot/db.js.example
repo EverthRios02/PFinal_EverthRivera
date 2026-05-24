@@ -5,7 +5,7 @@ const mysql = require('mysql2');
     host: 'localhost',
     user: '',
     password: '',
-    database: 'gestion_incidencias',
+    database: 'incidencias',
     waitForConnections: true,
     connectionLimit: 10,
     queueLimit: 0

@@ -60,7 +60,7 @@ function redirigirAvisoConError(string $codigo): void
     require_once __DIR__ . '/config.php';
     $ref = $_SERVER['HTTP_REFERER'] ?? '';
     $base = base_url('vistas/publica/avisar.php');
-    $destino = ($ref !== '' && str_contains($ref, 'Gestion_Incidencias')) ? $ref : $base;
+    $destino = ($ref !== '' && str_contains($ref, 'PFinal_EverthRivera')) ? $ref : $base;
     $sep = str_contains($destino, '?') ? '&' : '?';
     header('Location: ' . $destino . $sep . 'error=' . urlencode($codigo));
     exit();

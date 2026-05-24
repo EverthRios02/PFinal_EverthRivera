@@ -10,11 +10,11 @@ define('DB_PASS', 'everthPc');
 define('DB_NAME', 'incidencias');
 
 // Email (PHPMailer)
-define('PASS_MAIL', 'jjii gzbe mucr ijyx');
+define('PASS_MAIL', 'xxxx xxxx xxxx xxxx');
 
 /**
  * Devuelve la URL base del proyecto.
- * Ejemplo: base_url('login.php') -> http://localhost/Gestion_Incidencias/login.php
+ * Ejemplo: base_url('login.php') -> http://localhost/PFinal_EverthRivera/login.php
  */
 // En local apunta al XAMPP; en produccion cambiaramos a dominio real.
 $hostsLocales = ['localhost', '127.0.0.1'];

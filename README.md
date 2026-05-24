@@ -83,7 +83,7 @@ Instalación: `cd bot` → `npm install` (genera `node_modules/`; no se sube a G
 ## Estructura del proyecto
 
 ```
-Gestion_Incidencias/
+PFinal_EverthRivera/
 ├── app/
 │   ├── api/              # Endpoints JSON y formularios (auth, incidencias, usuarios, estadísticas)
 │   ├── middlewares/      # requerir_sesion.php, requerir_rol.php
@@ -128,7 +128,7 @@ Detalle completo en la sección [Dependencias](#dependencias).
 
 Coloca la carpeta en el directorio de XAMPP, por ejemplo:
 
-`C:\xampp\htdocs\Gestion_Incidencias`
+`C:\xampp\htdocs\PFinal_EverthRivera`
 
 ### 2. Base de datos
 
@@ -140,7 +140,7 @@ Coloca la carpeta en el directorio de XAMPP, por ejemplo:
 1. Copia `app/soporte/config.php.example` → `app/soporte/config.php`.
 2. Ajusta credenciales MySQL (`DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASS`).
 3. Si vas a enviar emails de bienvenida al crear usuarios, define `PASS_MAIL` (contraseña de aplicación de Gmail). Si no usas esa función, puedes dejar un valor de ejemplo.
-4. Revisa `SITE_URL` en `config.php` (por defecto `http://localhost/Gestion_Incidencias/` en local).
+4. Revisa `SITE_URL` en `config.php` (por defecto `http://localhost/PFinal_EverthRivera/` en local).
 
 > `config.php` está en `.gitignore`; no subas credenciales al repositorio.
 
@@ -170,7 +170,7 @@ Tras `npm install`, Puppeteer y el resto de dependencias del bot quedan en `bot/
 
 ### 5. Probar la aplicación
 
-**URL de inicio:** `http://localhost/Gestion_Incidencias/`
+**URL de inicio:** `http://localhost/PFinal_EverthRivera/`
 
 Tras importar `sql/base.sql`, puedes entrar con estos usuarios (contraseña común **`123456`**). También vale el **nombre** como identificador de login:
 
