@@ -12,12 +12,20 @@
 <link rel="stylesheet" href="<?= base_url('assets/css/header.css') ?>">
 <link rel="icon" type="image/x-icon" href="<?php echo base_url('assets/img/favicon.ico'); ?>">
 <header class="main-header">
-    <div class="header-container">
-        <a class="logo" href="<?= base_url('index.php') ?>">
+    <nav class="navbar navbar-expand-md main-header-navbar main-nav" aria-label="Navegación principal">
+        <a class="navbar-brand logo p-0" href="<?= base_url('index.php') ?>">
             <img src="<?= base_url('assets/img/logo.PNG') ?>" alt="Gestión Eléctrica" class="site-logo-img" width="200" height="56" decoding="async">
         </a>
-        <nav class="main-nav">
-            <ul class="nav nav-pills border-0" id="menuPrincipal" role="tablist">
+        <button class="navbar-toggler main-header-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#headerNavCollapse"
+                aria-controls="headerNavCollapse" aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="headerNavCollapse">
+            <ul class="navbar-nav ms-md-auto nav nav-pills border-0"
+                id="menuPrincipal"
+                <?= $enDashboard ? 'role="tablist"' : '' ?>>
 
                 <li class="nav-item">
                     <a class="nav-link" href="<?= base_url('index.php') ?>">
@@ -232,6 +240,18 @@
                     </li>
                 <?php endif; ?>
             </ul>
-        </nav>
-    </div>
+        </div>
+    </nav>
 </header>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    var collapseEl = document.getElementById('headerNavCollapse');
+    if (!collapseEl || typeof bootstrap === 'undefined') return;
+    var collapse = bootstrap.Collapse.getOrCreateInstance(collapseEl, { toggle: false });
+    collapseEl.querySelectorAll('a.nav-link, button.nav-link[data-bs-toggle="tab"]').forEach(function (el) {
+        el.addEventListener('click', function () {
+            if (collapseEl.classList.contains('show')) collapse.hide();
+        });
+    });
+});
+</script>

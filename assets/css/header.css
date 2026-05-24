@@ -1,22 +1,43 @@
-/* Estilos para el Header y Navegación */
+/* Anclas no quedan bajo el header sticky */
+:root {
+    --header-scroll-offset: 4.25rem;
+}
+
+@media (min-width: 768px) {
+    :root {
+        --header-scroll-offset: 4.5rem;
+    }
+}
+
+html {
+    scroll-padding-top: var(--header-scroll-offset);
+}
+
+/* Header sticky + navegación (desktop horizontal, móvil colapsable) */
 .main-header {
     position: sticky;
     top: 0;
     z-index: 1030;
     background-color: #ffffff;
     border-bottom: 1px solid #e0e0e0;
-    padding: 10px 0;
     margin-bottom: 20px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
-.header-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.main-header-navbar {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0.625rem 20px;
+    width: 100%;
+}
+
+.main-header-toggler {
+    border-color: rgba(0, 0, 0, 0.12);
+    padding: 0.35rem 0.55rem;
+}
+
+.main-header-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
 }
 
 .logo {
@@ -24,6 +45,7 @@
     display: flex;
     align-items: center;
     line-height: 0;
+    margin-right: 0.5rem;
 }
 
 .logo:hover {
@@ -44,13 +66,32 @@
     object-fit: contain;
 }
 
-.main-nav ul {
+.main-nav .navbar-nav {
     list-style: none;
     margin: 0;
     padding: 0;
-    display: flex;
-    align-items: center;
-    gap: 8px;
+    gap: 0.25rem;
+}
+
+@media (min-width: 768px) {
+    .main-nav .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .main-nav .navbar-nav {
+        width: 100%;
+        padding: 0.5rem 0 0.25rem;
+    }
+
+    .main-nav .nav-item {
+        width: 100%;
+    }
 }
 
 .main-nav .nav-link,
@@ -73,12 +114,21 @@
     transition: color 0.2s, background-color 0.2s;
 }
 
+@media (max-width: 767.98px) {
+    .main-nav .nav-link,
+    .main-nav a.nav-link,
+    .main-nav button.nav-link {
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 14px;
+    }
+}
+
 .main-nav .nav-link:hover {
     color: #0d6efd;
     background-color: rgba(0, 0, 0, 0.03);
 }
 
-/* Item activo*/
 .main-nav .nav-link.active,
 .main-nav a.active {
     color: #0d6efd !important;
@@ -111,7 +161,6 @@
     font-size: 1rem;
 }
 
-/* Salir */
 .main-header .nav-link.text-danger {
     color: #dc3545 !important;
 }

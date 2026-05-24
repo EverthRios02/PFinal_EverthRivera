@@ -1,8 +1,8 @@
 @import url('toast.css');
 
-/* Evita que anclas queden tapadas bajo el header sticky */
+/* Evita que anclas queden tapadas bajo el header sticky (ajuste fino en header.css) */
 html {
-    scroll-padding-top: 72px;
+    scroll-padding-top: 4.5rem;
 }
 
 /* Variables */
