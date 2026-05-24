@@ -1,0 +1,297 @@
+/* Página de inicio */
+:root {
+    --index-corporate: #0d6efd;
+    --index-corporate-rgb: 13, 110, 253;
+}
+
+.index-page {
+    background-color: #f4f7f6;
+}
+
+.index-page .main-header {
+    margin-bottom: 0;
+}
+
+.index-main {
+    min-height: calc(100vh - 180px);
+}
+
+/* Zona superior: degradado continuo desde el header hasta las tarjetas */
+.index-intro {
+    margin-top: 0;
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f5f9fe 18%,
+        #eef4fc 42%,
+        #f0f4f8 72%,
+        #f4f7f6 100%
+    );
+}
+
+.index-hero-content {
+    padding-bottom: 2.75rem;
+}
+
+.index-acciones {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+@media (min-width: 992px) {
+    .index-hero-content {
+        padding-bottom: 3.75rem;
+    }
+}
+
+.index-hero__sesion-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+.index-hero__sesion {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15rem;
+    padding: 0.45rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #495057;
+    background: #fff;
+    border: 1px solid rgba(var(--index-corporate-rgb), 0.2);
+    box-shadow: 0 2px 8px rgba(var(--index-corporate-rgb), 0.08);
+}
+
+.index-hero__sesion .bi {
+    color: var(--index-corporate);
+    font-size: 0.95rem;
+}
+
+.index-hero__sesion strong {
+    color: #212529;
+    font-weight: 600;
+}
+
+.index-hero__titulo {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #212529;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+}
+
+.index-hero__acento {
+    color: var(--index-corporate);
+}
+
+.index-hero__subtitulo {
+    color: #5c6570;
+    font-size: 1.1rem;
+    max-width: 560px;
+    line-height: 1.5;
+}
+
+/* Tarjetas de acción */
+.index-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 1.75rem 1.5rem 1.5rem;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.index-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1.25rem rgba(var(--index-corporate-rgb), 0.12) !important;
+}
+
+.index-card__body {
+    flex: 1 1 auto;
+}
+
+.index-card__cta {
+    margin-top: auto;
+    padding-top: 0.25rem;
+}
+
+.index-btn-accion {
+    min-width: 11.5rem;
+    padding: 0.5rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.index-card .btn-outline-primary {
+    --bs-btn-color: var(--index-corporate);
+    --bs-btn-border-color: var(--index-corporate);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--index-corporate);
+    --bs-btn-hover-border-color: var(--index-corporate);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--index-corporate);
+    --bs-btn-active-border-color: var(--index-corporate);
+}
+
+.index-card__icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 1.1rem;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+}
+
+.index-card__icon--aviso {
+    background: rgba(220, 53, 69, 0.12);
+    color: #dc3545;
+}
+
+.index-card__icon--seguimiento {
+    background: rgba(var(--index-corporate-rgb), 0.12);
+    color: var(--index-corporate);
+}
+
+.index-card__icon--panel {
+    background: rgba(var(--index-corporate-rgb), 0.12);
+    color: var(--index-corporate);
+}
+
+.index-card__icon--acceso {
+    background: rgba(var(--index-corporate-rgb), 0.1);
+    color: var(--index-corporate);
+}
+
+.index-card__titulo {
+    font-weight: 600;
+    margin-bottom: 0.65rem;
+    color: #2c3e50;
+}
+
+.index-card__texto {
+    margin-bottom: 0;
+    line-height: 1.45;
+}
+
+.index-code {
+    font-size: 0.85em;
+    color: var(--index-corporate);
+    background: rgba(var(--index-corporate-rgb), 0.08);
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+}
+
+/* Flujo del servicio */
+.index-pasos {
+    background: linear-gradient(180deg, #f4f7f6 0%, #fafbfc 35%, #ffffff 100%);
+    border-top: 1px solid #e9ecef;
+    margin-top: 1rem;
+}
+
+.index-pasos__inner {
+    padding-top: 3rem;
+    padding-bottom: 3.5rem;
+}
+
+@media (min-width: 992px) {
+    .index-pasos__inner {
+        padding-top: 3.5rem;
+        padding-bottom: 4rem;
+    }
+}
+
+.index-pasos__eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--index-corporate);
+    background: rgba(var(--index-corporate-rgb), 0.1);
+    padding: 0.35rem 0.85rem;
+    border-radius: 50rem;
+}
+
+.index-pasos__titulo {
+    font-weight: 800;
+    color: #212529;
+    letter-spacing: -0.02em;
+}
+
+.index-pasos__intro {
+    max-width: 520px;
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
+.index-paso-card {
+    position: relative;
+    z-index: 1;
+    background: #fff;
+    border: none;
+    border-radius: 14px;
+    padding: 2rem 1.35rem 1.5rem;
+    box-shadow: 0 0.125rem 0.35rem rgba(0, 0, 0, 0.04);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.index-paso-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.65rem 1.35rem rgba(var(--index-corporate-rgb), 0.12);
+}
+
+.index-paso__num {
+    position: absolute;
+    top: -0.65rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: var(--index-corporate);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(var(--index-corporate-rgb), 0.35);
+    border: 3px solid #fff;
+}
+
+.index-paso__icon {
+    width: 56px;
+    height: 56px;
+    margin: 0.75rem auto 1rem;
+    border-radius: 50%;
+    background: rgba(var(--index-corporate-rgb), 0.1);
+    color: var(--index-corporate);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.index-paso-card:hover .index-paso__icon {
+    background: rgba(var(--index-corporate-rgb), 0.16);
+    transform: scale(1.06);
+}
+
+.index-paso__titulo {
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.index-paso__texto {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+}

@@ -1,0 +1,903 @@
+body {
+    background-color: #f4f7f6;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* cajas blancas de cada pestaña del dashboard */
+.dashboard-seccion-panel,
+#seccion-incidencias,
+#seccion-usuarios,
+#seccion-estadisticas,
+#seccion-nueva,
+#seccion-cuenta {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 2rem;
+}
+
+.dashboard-seccion-panel--estrecho {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Formularios compactos del dashboard (nueva incidencia, mi cuenta) */
+.admin-formulario-aviso__intro {
+    margin-bottom: 0;
+}
+
+.admin-formulario-panel .form-floating > .form-control,
+.admin-formulario-aviso .form-floating > .form-control {
+    min-height: 2.75rem;
+    padding-top: 1.125rem;
+    padding-bottom: 0.375rem;
+}
+
+.admin-formulario-panel .form-floating > label,
+.admin-formulario-aviso .form-floating > label {
+    padding-top: 0.625rem;
+    padding-bottom: 0.625rem;
+}
+
+/* Textarea descripción*/
+.admin-formulario-aviso .form-floating > textarea.admin-formulario-aviso__textarea {
+    height: auto;
+    min-height: 6.5rem;
+    resize: vertical;
+}
+
+.admin-formulario-aviso .form-floating > textarea.admin-formulario-aviso__textarea:focus,
+.admin-formulario-aviso .form-floating > textarea.admin-formulario-aviso__textarea:not(:placeholder-shown),
+.admin-formulario-aviso .form-floating.form-floating--filled > textarea.admin-formulario-aviso__textarea {
+    padding-top: 1.625rem;
+    padding-bottom: 0.625rem;
+}
+
+.admin-formulario-aviso .form-floating > textarea.admin-formulario-aviso__textarea:focus ~ label,
+.admin-formulario-aviso .form-floating > textarea.admin-formulario-aviso__textarea:not(:placeholder-shown) ~ label,
+.admin-formulario-aviso .form-floating.form-floating--filled > textarea.admin-formulario-aviso__textarea ~ label {
+    opacity: 0.65;
+    transform: scale(0.85) translateY(-0.5rem) translateX(0.15rem);
+}
+
+.admin-formulario-panel__secundario {
+    border-top: 1px solid var(--bs-border-color);
+    margin-top: 1rem;
+    padding-top: 1rem;
+}
+
+.admin-formulario-panel__etiqueta {
+    letter-spacing: 0.04em;
+    margin-bottom: 0;
+}
+
+/* Panel Nueva incidencia */
+.nueva-incidencia-panel .nueva-incidencia-header__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    font-size: 1.5rem;
+}
+
+.nueva-incidencia-panel .nueva-incidencia-header__titulo .bi {
+    color: var(--bs-primary);
+    font-size: 1.65rem;
+}
+
+.nueva-incidencia-panel .nueva-incidencia-header__intro .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+.nueva-incidencia-panel .nueva-incidencia-form {
+    width: 100%;
+    max-width: none;
+}
+
+.nueva-incidencia-panel .nueva-incidencia-bloque {
+    padding: 1.15rem 1.25rem;
+    border-radius: 10px;
+    background: #fafbfc;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.nueva-incidencia-panel .nueva-incidencia-label-icon {
+    color: var(--bs-primary);
+    margin-right: 0.2rem;
+}
+
+.nueva-incidencia-panel .nueva-incidencia-form__acciones {
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+}
+
+.nueva-incidencia-panel .nueva-incidencia-form__btn-wrap {
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Pantalla Cambiar contraseña (auth) */
+.cambiar-pass-panel .cambiar-pass-header__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.cambiar-pass-panel .cambiar-pass-header__titulo .bi {
+    color: var(--bs-primary);
+    font-size: 1.65rem;
+}
+
+.cambiar-pass-panel .cambiar-pass-header__intro .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+.cambiar-pass-panel .cambiar-pass-form {
+    width: 100%;
+    max-width: none;
+}
+
+.cambiar-pass-panel .cambiar-pass-bloque {
+    padding: 1.15rem 1.25rem;
+    border-radius: 10px;
+    background: #fafbfc;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.cambiar-pass-panel .cambiar-pass-label-icon {
+    color: var(--bs-primary);
+    margin-right: 0.2rem;
+}
+
+.cambiar-pass-panel .cambiar-pass-form__acciones {
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+}
+
+.cambiar-pass-panel .cambiar-pass-form__btn-wrap {
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cambiar-pass-panel .form-control.is-invalid {
+    border-color: var(--bs-danger);
+}
+
+/* Panel Mi cuenta */
+#seccion-cuenta .mi-cuenta-header__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    font-size: 1.5rem;
+}
+
+#seccion-cuenta .mi-cuenta-header__titulo .bi {
+    color: var(--bs-primary);
+    font-size: 1.65rem;
+}
+
+#seccion-cuenta .mi-cuenta-header__intro .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+#seccion-cuenta .mi-cuenta-form {
+    width: 100%;
+    max-width: none;
+}
+
+#seccion-cuenta .mi-cuenta-bloque {
+    padding: 1.15rem 1.25rem;
+    border-radius: 10px;
+    background: #fafbfc;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+#seccion-cuenta .mi-cuenta-bloque__ayuda .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+#seccion-cuenta .mi-cuenta-label-icon {
+    color: var(--bs-primary);
+    margin-right: 0.2rem;
+}
+
+#seccion-cuenta .mi-cuenta-form__acciones {
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+}
+
+#seccion-cuenta .mi-cuenta-form__btn-wrap {
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#seccion-cuenta .form-control.is-invalid {
+    border-color: var(--bs-danger);
+}
+
+#seccion-cuenta .admin-formulario-panel__secundario {
+    border-top: none;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+/* Panel Incidencias (admin, técnico, cliente) */
+#seccion-incidencias .incidencias-panel-header__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    font-size: 1.5rem;
+}
+
+#seccion-incidencias .incidencias-panel-header__titulo .bi {
+    color: var(--bs-primary);
+    font-size: 1.65rem;
+}
+
+#seccion-incidencias .incidencias-panel-header__intro .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+#seccion-incidencias .incidencias-panel-bloque {
+    padding: 1.15rem 1.25rem;
+    border-radius: 10px;
+    background: #fafbfc;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+#seccion-incidencias .incidencias-panel-bloque__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6c757d;
+    margin: 0 0 0.85rem;
+}
+
+#seccion-incidencias .incidencias-panel-bloque__titulo .bi {
+    font-size: 1.05rem;
+    color: #6c757d;
+}
+
+#seccion-incidencias .admin-filtros-incidencias--en-bloque {
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#seccion-incidencias .incidencias-panel-bloque--listado .table thead th .bi {
+    color: #495057;
+    opacity: 0.9;
+}
+
+/* tarjetas de (pendiente / curso / fin) */
+.admin-kpi {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.admin-kpi:hover {
+    transform: translateY(-4px);
+}
+
+.admin-kpi--pendiente {
+    border-left: 5px solid #dc3545;
+}
+
+.admin-kpi--en-curso {
+    border-left: 5px solid #0d6efd;
+}
+
+.admin-kpi--finalizada {
+    border-left: 5px solid #198754;
+}
+
+.admin-kpi__icon {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-kpi__titulo {
+    letter-spacing: 0.03em;
+}
+
+.admin-kpi__valor {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.admin-kpi-cola .display-6 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+}
+
+/* tablas */
+.table thead th {
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    border-bottom-width: 1px;
+}
+
+/* centrar celdas  */
+#seccion-incidencias .table th,
+#seccion-incidencias .table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+#seccion-usuarios .table th,
+#seccion-usuarios .table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+#seccion-estadisticas .table th,
+#seccion-estadisticas .table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+h1,
+h2 {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+hr {
+    opacity: 0.1;
+}
+
+/* filtros incidencias */
+.admin-filtros-incidencias {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    padding: 0.65rem 1rem;
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.admin-filtros-incidencias__icono {
+    width: 2.25rem;
+    height: 2.25rem;
+    background: #eceff1;
+    color: #495057;
+    font-size: 0.9rem;
+}
+
+.admin-filtros-incidencias__campos {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.admin-filtros-field {
+    width: auto;
+    min-width: 11.5rem;
+    max-width: 100%;
+}
+
+.admin-filtros-incidencias .input-group-text {
+    background: #f8f9fa;
+    border-color: #dee2e6;
+    color: #495057;
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+}
+
+.admin-filtros-incidencias .form-select {
+    border-color: #dee2e6;
+    font-size: 0.875rem;
+}
+
+.admin-filtros-incidencias .form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.15);
+}
+
+.incidencia-card__titulo,
+.usuario-card__titulo {
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+.incidencia-card .d-flex.justify-content-between .btn {
+    flex-shrink: 0;
+}
+
+.usuario-card__acciones .d-inline-flex {
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.carga-tecnico-card__metrica {
+    padding: 0.35rem 0;
+}
+
+.carga-tecnico-card__metrica .fw-semibold {
+    font-size: 1.05rem;
+}
+
+/* Iconos en cabeceras y celdas de tablas */
+.table thead th .bi {
+    opacity: 0.9;
+    vertical-align: -0.125em;
+}
+
+.tabla-celda-con-icono__ico {
+    font-size: 0.95em;
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+#seccion-incidencias .table thead th .bi,
+#seccion-usuarios .table thead th .bi,
+#seccion-estadisticas .table thead th .bi {
+    color: var(--bs-primary, #0d6efd);
+}
+
+.incidencia-card__titulo .bi,
+.usuario-card__titulo .bi,
+.carga-tecnico-card h3 .bi,
+.dificultad-tecnico-card h3 .bi {
+    opacity: 0.95;
+}
+
+.dificultad-tecnico-cards-list .dificultad-tecnico-card:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* badges estado */
+.badge-admin-estado {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.2;
+    padding: 0.3em 0.7em;
+    white-space: nowrap;
+}
+
+.badge-admin-estado--pendiente {
+    color: #9a1c30;
+    background: #fdecef;
+    border: 1px solid #f5c2c7;
+    border-radius: 0.375rem;
+}
+
+.badge-admin-estado--en_curso {
+    color: #fff;
+    background: #0d6efd;
+    border: 1px solid rgba(13, 110, 253, 0.85);
+    border-radius: 50rem;
+    box-shadow: 0 1px 4px rgba(13, 110, 253, 0.28);
+}
+
+.badge-admin-estado--finalizada {
+    color: #146c43;
+    background: #d1e7dd;
+    border: 1px solid #badbcc;
+    border-radius: 0.375rem;
+}
+
+.badge-admin-estado--otro {
+    color: #495057;
+    background: #f1f3f5;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+}
+
+/* badges prioridad */
+.badge-admin-prioridad {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.2;
+    padding: 0.3em 0.7em;
+    white-space: nowrap;
+    border-radius: 50rem;
+}
+
+.badge-admin-prioridad--alta {
+    color: #7f1d1d;
+    background: #fdeaea;
+    border: 1px solid #f0c4c4;
+}
+
+.badge-admin-prioridad--media {
+    color: #8a4b12;
+    background: #fff8ec;
+    border: 1px solid #f2e0c4;
+}
+
+.badge-admin-prioridad--baja {
+    color: #4a5568;
+    background: #eef2f7;
+    border: 1px solid #d8e0ea;
+}
+
+.badge-admin-prioridad--otro {
+    color: #495057;
+    background: #f1f3f5;
+    border: 1px solid #dee2e6;
+}
+
+.modal-campo-solo-lectura {
+    background-color: #f1f3f5;
+    border: 1px solid #e9ecef;
+}
+
+.modal-timeline { 
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+}
+
+/* Modal gestionar incidencia (admin/tecnico) */
+.modal-gestion-incidencia .modal-gestion-incidencia__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__label .bi {
+    color: var(--bs-primary);
+    font-size: 1rem;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__addon {
+    background-color: #f1f3f5;
+    border-color: #dee2e6;
+    color: #495057;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__addon .bi {
+    font-size: 0.95rem;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__section-title {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6c757d;
+    margin-bottom: 0.75rem;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__section-title .bi {
+    font-size: 1rem;
+    color: var(--bs-primary);
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__readonly-label {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #6c757d;
+    margin-bottom: 0.25rem;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__readonly-label .bi {
+    color: var(--bs-primary);
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__contexto-desc {
+    max-height: 7rem;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: #212529;
+    line-height: 1.45;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__contexto .badge-admin-prioridad {
+    flex-shrink: 0;
+    font-size: 0.75rem;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__readonly strong,
+.modal-gestion-incidencia .modal-gestion-incidencia__readonly p,
+.modal-gestion-incidencia .modal-gestion-incidencia__readonly > span:not(.modal-gestion-incidencia__readonly-label) {
+    display: block;
+}
+
+.modal-gestion-incidencia .modal-gestion-incidencia__notify {
+    transition: background-color 0.15s ease;
+}
+
+.modal-gestion-incidencia .form-text .bi {
+    opacity: 0.85;
+}
+
+.modal-alta-usuario .modal-gestion-incidencia__label .bi,
+.modal-alta-usuario .modal-gestion-incidencia__addon .bi {
+    color: var(--bs-success);
+}
+
+.modal-alta-usuario .modal-body > .text-muted .bi {
+    color: var(--bs-success);
+}
+
+.modal-editar-usuario .modal-gestion-incidencia__label .bi,
+.modal-editar-usuario .modal-gestion-incidencia__addon .bi {
+    color: var(--bs-primary);
+}
+
+.modal-editar-usuario .form-text .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+/* Modal detalle incidencia (cliente): compacto */
+.modal-detalle-cliente .modal-detalle-cliente__kpi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    padding: 0.5rem 0.75rem;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__kpi-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    min-width: 0;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__label {
+    display: block;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #6c757d;
+    margin-bottom: 0;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__valor {
+    font-size: 0.875rem;
+    line-height: 1.3;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__campo {
+    padding: 0.45rem 0.65rem;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__campo--resolucion {
+    background-color: #f0fdf4;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__texto {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    margin-top: 0.15rem;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__historial {
+    margin-top: 0.25rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e9ecef;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__timeline {
+    max-height: 140px;
+    overflow-y: auto;
+    padding: 0.4rem 0.6rem !important;
+    margin-top: 0.25rem;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__timeline .mb-3 {
+    margin-bottom: 0.65rem !important;
+}
+
+.modal-detalle-cliente .modal-detalle-cliente__historial-vacio {
+    padding: 0.25rem 0;
+}
+
+.estadisticas-filtro-toggle {
+    cursor: pointer;
+}
+
+.estadisticas-filtro-toggle:hover {
+    background-color: rgba(0, 0, 0, 0.03) !important;
+}
+
+.estadisticas-filtro-chevron {
+    transition: transform 0.2s ease;
+}
+
+.estadisticas-filtro-toggle:not(.collapsed) .estadisticas-filtro-chevron {
+    transform: rotate(180deg);
+}
+
+/* Panel Estadísticas (admin) */
+#seccion-estadisticas .estadisticas-panel-header__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    font-size: 1.5rem;
+}
+
+#seccion-estadisticas .estadisticas-panel-header__titulo .bi {
+    color: var(--bs-primary);
+    font-size: 1.65rem;
+}
+
+#seccion-estadisticas .estadisticas-panel-header__intro .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+#seccion-estadisticas .estadisticas-bloque {
+    padding: 1.25rem 1.35rem;
+    border-radius: 10px;
+    background: #fafbfc;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+#seccion-estadisticas .estadisticas-bloque__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 1.15rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6c757d;
+}
+
+#seccion-estadisticas .estadisticas-bloque__titulo .bi {
+    font-size: 1.05rem;
+    color: #6c757d;
+}
+
+/* Panel Usuarios (admin) */
+#seccion-usuarios .usuarios-panel-header__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    font-size: 1.5rem;
+}
+
+#seccion-usuarios .usuarios-panel-header__titulo .bi {
+    color: var(--bs-primary);
+    font-size: 1.65rem;
+}
+
+#seccion-usuarios .usuarios-panel-header__intro .bi {
+    color: var(--bs-primary);
+    opacity: 0.85;
+}
+
+#seccion-usuarios .usuarios-panel-bloque {
+    padding: 1.15rem 1.25rem;
+    border-radius: 10px;
+    background: #fafbfc;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+#seccion-usuarios .usuarios-panel-bloque__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6c757d;
+    margin: 0 0 0.85rem;
+}
+
+#seccion-usuarios .usuarios-panel-bloque__titulo .bi {
+    font-size: 1.05rem;
+    color: #6c757d;
+}
+
+#seccion-usuarios .usuarios-panel-filtros.admin-filtros-incidencias--en-bloque {
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#seccion-usuarios .usuarios-panel-bloque--listado .table thead th .bi {
+    color: #495057;
+    opacity: 0.9;
+}
+
+/* Listado incidencias sin columna prioridad (panel cliente) */
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table th:nth-child(1),
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table td:nth-child(1) {
+    width: 12%;
+}
+
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table th:nth-child(2),
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table td:nth-child(2) {
+    width: 34%;
+    text-align: left;
+}
+
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table th:nth-child(3),
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table td:nth-child(3) {
+    width: 16%;
+}
+
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table th:nth-child(4),
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table td:nth-child(4) {
+    width: 24%;
+}
+
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table th:nth-child(5),
+#seccion-incidencias.incidencias-panel--sin-prioridad .incidencias-panel-bloque--listado .table td:nth-child(5) {
+    width: 14%;
+}
+
+#seccion-incidencias.incidencias-panel--sin-prioridad .admin-filtros-incidencias__campos .admin-filtros-field {
+    flex: 1 1 12rem;
+    max-width: 100%;
+}
+
+/* Tabla incidencias y listado usuarios (móvil) */
+@media (max-width: 767.98px) {
+    #seccion-incidencias .admin-filtros-field {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #seccion-usuarios .usuarios-panel-filtros .col-md-8,
+    #seccion-usuarios .usuarios-panel-filtros .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,28 @@
+# --- Node.js (Carpeta del Bot) ---
+# No subimos las librerías, se recuperan con 'npm install'
+bot/node_modules/
+bot/npm-debug.log*
+node_modules/
+
+# SEGURIDAD: No subimos archivos de configuración sensibles ni sesiones
+bot/.wwebjs_auth/
+bot/.wwebjs_cache/
+bot/session.json
+bot/db.js
+
+# --- PHP y Configuración ---
+app/soporte/config.php
+
+# Logs de errores de XAMPP
+php_error.log
+
+# --- Documentación local (no se sube al repo) ---
+docs/
+
+# --- Archivos del Sistema y Editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.bak

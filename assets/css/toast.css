@@ -1,0 +1,72 @@
+/* Toast del sistema — colores alineados con la app (no verde Bootstrap por defecto) */
+:root {
+    --toast-exito: #309c42;
+    --toast-exito-suave: #eaf6ec;
+    --toast-error: #dc3545;
+    --toast-error-suave: #fdecee;
+    --toast-advertencia: #d39e00;
+    --toast-advertencia-suave: #fff8e6;
+}
+
+.toast-notificacion {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    min-width: 300px;
+    max-width: 420px;
+    box-shadow: 0 0.5rem 1.25rem rgba(44, 62, 80, 0.18);
+    background: #fff;
+}
+
+.toast-notificacion__header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 0.85rem;
+    border: 0;
+    font-size: 0.95rem;
+}
+
+.toast-notificacion__icon {
+    font-size: 1.2rem;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.toast-notificacion__body {
+    padding: 0.75rem 1rem;
+    color: var(--oscuro, #2c3e50);
+    font-size: 0.9rem;
+    line-height: 1.45;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.toast-notificacion--success .toast-notificacion__header {
+    background: var(--toast-exito);
+    color: #fff;
+}
+
+.toast-notificacion--success .toast-notificacion__body {
+    background: var(--toast-exito-suave);
+    border-left: 4px solid var(--toast-exito);
+}
+
+.toast-notificacion--danger .toast-notificacion__header {
+    background: var(--toast-error);
+    color: #fff;
+}
+
+.toast-notificacion--danger .toast-notificacion__body {
+    background: var(--toast-error-suave);
+    border-left: 4px solid var(--toast-error);
+}
+
+.toast-notificacion--warning .toast-notificacion__header {
+    background: var(--toast-advertencia);
+    color: #fff;
+}
+
+.toast-notificacion--warning .toast-notificacion__body {
+    background: var(--toast-advertencia-suave);
+    border-left: 4px solid var(--toast-advertencia);
+}

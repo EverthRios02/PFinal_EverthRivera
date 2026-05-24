@@ -1,0 +1,29 @@
+<?php
+if (session_status() !== PHP_SESSION_ACTIVE) {
+    session_start();
+}
+// Datos de ejemplo para que cualquiera que clone el repo sepa que poner
+// Base de datos
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'gestion_incidencias');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_CHARSET', 'utf8mb4');
+
+// Email (PHPMailer)
+define('PASS_MAIL', 'xxxx xxxx xxxx xxxx');
+
+/**
+ * Devuelve la URL base del proyecto.
+ * Ejemplo: base_url('login.php') -> http://localhost/Gestion_Incidencias/login.php
+ */
+// En local apunta al XAMPP; en produccion cambiaramos a dominio real.
+$hostsLocales = ['localhost', '127.0.0.1'];
+$esLocal = in_array($_SERVER['HTTP_HOST'] ?? '', $hostsLocales, true);
+define('SITE_URL', $esLocal
+    ? 'http://localhost/Gestion_Incidencias/'
+    : 'https://tu-dominio.com/'
+);
+function base_url($path = '') {
+    return SITE_URL . ltrim($path, '/');
+}

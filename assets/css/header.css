@@ -1,0 +1,122 @@
+/* Estilos para el Header y Navegación */
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    line-height: 0;
+}
+
+.logo:hover {
+    opacity: 0.92;
+}
+
+.logo:focus-visible {
+    outline: 2px solid var(--primario, #0d6efd);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.site-logo-img {
+    display: block;
+    height: 44px;
+    width: auto;
+    max-width: min(220px, 55vw);
+    object-fit: contain;
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-nav .nav-link,
+.main-nav a.nav-link,
+.main-nav button.nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: none !important;
+    border: none !important;
+    border-radius: 6px;
+    color: #555;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.5;
+    padding: 8px 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.main-nav .nav-link:hover {
+    color: #0d6efd;
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* Item activo*/
+.main-nav .nav-link.active,
+.main-nav a.active {
+    color: #0d6efd !important;
+    font-weight: 600 !important;
+    background-color: rgba(13, 110, 253, 0.10) !important;
+    border-bottom: none !important;
+    position: relative;
+}
+
+.main-nav .nav-link.active::before,
+.main-nav a.active::before {
+    content: "";
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #0d6efd;
+    margin-right: 2px;
+}
+
+.main-nav .nav-link.active:hover,
+.main-nav a.active:hover {
+    background-color: rgba(13, 110, 253, 0.15) !important;
+    color: #0d6efd !important;
+}
+
+.main-header .nav-link i,
+.main-header .nav-link .bi {
+    margin: 0 !important;
+    vertical-align: middle;
+    font-size: 1rem;
+}
+
+/* Salir */
+.main-header .nav-link.text-danger {
+    color: #dc3545 !important;
+}
+
+.main-header .nav-link.text-danger:hover {
+    color: #a71d2a !important;
+    background-color: rgba(220, 53, 69, 0.1) !important;
+}

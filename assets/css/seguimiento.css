@@ -1,0 +1,96 @@
+/* Panel público de seguimiento por código (alineado con dashboard / admin) */
+
+.seguimiento-panel {
+    margin-bottom: 2rem;
+}
+
+.seguimiento-header__titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--oscuro, #2c3e50);
+    font-weight: 700;
+}
+
+.seguimiento-header__titulo .bi {
+    color: var(--bs-primary);
+}
+
+.seguimiento-label-icon,
+.seguimiento-campo__label .bi {
+    color: var(--bs-primary);
+}
+
+.seguimiento-code-hint {
+    font-size: 0.9em;
+    color: var(--bs-primary);
+    background: rgba(13, 110, 253, 0.08);
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+}
+
+.seguimiento-form__grupo .input-group-text {
+    background: #f8f9fa;
+    border-color: #dee2e6;
+    color: #495057;
+}
+
+.seguimiento-codigo-destacado {
+    display: inline-block;
+    font-size: 1.35rem;
+    letter-spacing: 0.12em;
+    padding: 0.35rem 0.85rem;
+    background: rgba(13, 110, 253, 0.1);
+    border: 1px solid rgba(13, 110, 253, 0.25);
+    border-radius: 8px;
+    color: var(--oscuro, #2c3e50);
+}
+
+.seguimiento-resultado__titulo {
+    letter-spacing: 0.04em;
+}
+
+.seguimiento-campo {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+}
+
+.seguimiento-campo__label {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #6c757d;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+.seguimiento-campo__texto {
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.45;
+    color: #212529;
+}
+
+.seguimiento-campo--resolucion {
+    background: #f0fdf4;
+    border-color: #a3cfbb;
+}
+
+@media (max-width: 575.98px) {
+    .seguimiento-form__grupo {
+        flex-wrap: wrap;
+    }
+
+    .seguimiento-form__grupo .btn {
+        width: 100%;
+        margin-top: 0.25rem;
+        border-radius: 0.375rem !important;
+    }
+
+    .seguimiento-form__grupo .form-control {
+        border-radius: 0.375rem !important;
+    }
+}

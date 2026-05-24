@@ -1,0 +1,14 @@
+//Conexion de Node.js a la base de datos mysql
+const mysql = require('mysql2');
+//Pool para el grupo de conexiones
+ const pool = mysql.createPool({
+    host: 'localhost',
+    user: '',
+    password: '',
+    database: 'gestion_incidencias',
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0
+ });
+ //Para que otros archivos puedan usar esto, hay qeu expoertarlo
+ module.exports = pool.promise();
